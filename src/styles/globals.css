@@ -8,3 +8,19 @@
   border-radius: var(--radius);
   overflow: hidden;
 }
+
+/* Code block styling */
+pre.code-block {
+  margin: 0;
+  padding: 12px 14px;
+  background: rgba(0,0,0,0.08);
+  border-radius: 8px;
+  overflow: auto;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+code.inline {
+  padding: 0 4px;
+  background: rgba(0,0,0,0.06);
+  border-radius: 4px;
+}

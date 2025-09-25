@@ -10,7 +10,7 @@ export const buildTheme = (mode = 'light') => {
         },
       },
       MuiContainer: {
-        defaultProps: { maxWidth: 'lg' },
+        defaultProps: { maxWidth: false, disableGutters: true },
       },
     },
   })
